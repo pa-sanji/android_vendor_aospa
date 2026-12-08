@@ -6,10 +6,24 @@
 <manifest>
   <include name="../platforms/kona.xml" />
 
-  <project path="device/xiaomi/alioth" name="AOSPA/android_device_xiaomi_alioth" remote="aospa" revision="uvite" />
-  <project path="hardware/xiaomi" name="AOSPA/android_hardware_xiaomi" remote="aospa" revision="uvite" />
-  <project path="kernel/msm-4.19" name="AOSPA/android_kernel_xiaomi_sm8250" remote="aospa" revision="uvite" />
-  <project path="vendor/nxp/opensource/halimpl" name="AOSPA/android_vendor_nxp_opensource_halimpl" remote="aospa" revision="uvite-SN100X-legacy" />
-  <project path="vendor/nxp/opensource/hidlimpl" name="AOSPA/android_vendor_nxp_opensource_hidlimpl" remote="aospa" revision="uvite-SN100X-legacy" />
-  <project path="vendor/xiaomi" name="proprietary_vendor_xiaomi" remote="blobs" revision="uvite" clone-depth="1" />
+  <project path="device/xiaomi/camera" name="pa-sanji/device_xiaomi_camera" remote="github" revision="calcite" />
+  <project path="vendor/xiaomi/camera" name="pa-sanji/vendor_xiaomi_camera" remote="github" revision="calcite" />
+  <project path="hardware/qcom/gps" name="pa-sanji/android_hardware_qcom_gps" remote="github" revision="calcite" />
+  <project path="hardware/qcom/display" name="pa-sanji/android_hardware_qcom_display" remote="github" revision="calcite" />
+  <project path="hardware/qcom/media" name="pa-sanji/android_hardware_qcom_media" remote="github" revision="calcite" />
+  <project path="vendor/qcom/opensource/usb" name="pa-sanji/android_vendor_qcom-opensource_usb" remote="github" revision="calcite" />
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="pa-sanji/android_hardware_qcom_audio" remote="github" revision="calcite" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="pa-sanji/android_hardware_qcom_thermal" remote="github" revision="calcite" />
+
+  <project path="device/xiaomi/alioth" name="pa-sanji/device_xiaomi_aliothCLO" remote="github" revision="calcite" />
+  <project path="hardware/samsung-ext/interfaces" name="pa-sanji/hardware_samsung-extra_interfaces" remote="github" revision="calcite" />
+  <project path="hardware/xiaomi" name="pa-sanji/android_hardware_xiaomi" remote="github" revision="calcite" />
+  <project path="kernel/msm-4.19" name="pa-sanji/xiaomi_sm8250_kernel_e404" remote="github" revision="calcite" clone-depth="1" />
+  <project path="vendor/xiaomi" name="pa-sanji/proprietary_vendor_xiaomi" remote="github" revision="calcite" clone-depth="1" />
+  <project path="vendor/nxp/opensource/halimpl" name="pa-sanji/android_vendor_nxp_opensource_halimpl" remote="github" revision="calcite" />
+  <project path="vendor/nxp/opensource/hidlimpl" name="pa-sanji/android_vendor_nxp_opensource_hidlimpl" remote="github" revision="calcite" />
+  <project path="hardware/interfaces" name="pa-sanji/hardware_interfaces" remote="github" revision="calcite" />
+  <project path="vendor/qcom/opensource/power" name="pa-sanji/vendor_qcom_opensource_power" remote="github" revision="calcite" />
+  <project path="hardware/dolby" name="pa-sanji/android_hardware_dolby" remote="github" revision="calcite" />
+  <project path="packages/apps/GameBar" name="pa-sanji/packages_apps_GameBar" remote="github" revision="calcite" />
 </manifest>
