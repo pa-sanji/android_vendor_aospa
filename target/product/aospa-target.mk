@@ -169,6 +169,10 @@ PRODUCT_PACKAGES += \
     Jelly \
     LatinIME \
     messaging
+
+# OmniJaws weather provider for the Launcher weather card.
+PRODUCT_PACKAGES += \
+    OmniJaws
 $(call inherit-product, vendor/google/gms/config.mk)
 $(call inherit-product, vendor/google/pixel/config.mk)
 ifneq ($(TARGET_EXCLUDE_GMODULES), true)

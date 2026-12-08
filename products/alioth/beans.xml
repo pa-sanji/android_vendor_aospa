@@ -26,4 +26,5 @@
   <project path="vendor/qcom/opensource/power" name="pa-sanji/vendor_qcom_opensource_power" remote="github" revision="calcite" />
   <project path="hardware/dolby" name="pa-sanji/android_hardware_dolby" remote="github" revision="calcite" />
   <project path="packages/apps/GameBar" name="pa-sanji/packages_apps_GameBar" remote="github" revision="calcite" />
+  <project path="packages/services/OmniJaws" name="pa-sanji/packages_services_OmniJaws" remote="github" revision="arc" />
 </manifest>
