@@ -46,8 +46,6 @@ PRODUCT_PACKAGES += \
     Etar \
     ExactCalculator \
     Canvas \
-    Glimpse \
-    Jelly \
     LatinIME \
     messaging \
     Recorder \
@@ -165,8 +163,6 @@ PRODUCT_PACKAGES += \
     DocumentsUI \
     Etar \
     ExactCalculator \
-    Glimpse \
-    Jelly \
     LatinIME \
     messaging
 
