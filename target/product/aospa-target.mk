@@ -157,6 +157,18 @@ PRODUCT_PACKAGES += \
 # Google - GMS, Pixel, and Mainline Modules
 ifneq ($(TARGET_DISABLES_GMS), true)
 $(warning Building With GMS)
+# Minimal GMS: AOSP apps for the functions not provided by Google apps.
+PRODUCT_PACKAGES += \
+    Contacts \
+    Dialer \
+    DeskClock \
+    DocumentsUI \
+    Etar \
+    ExactCalculator \
+    Glimpse \
+    Jelly \
+    LatinIME \
+    messaging
 $(call inherit-product, vendor/google/gms/config.mk)
 $(call inherit-product, vendor/google/pixel/config.mk)
 ifneq ($(TARGET_EXCLUDE_GMODULES), true)
