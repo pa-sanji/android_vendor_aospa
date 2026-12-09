@@ -43,7 +43,6 @@ PRODUCT_PACKAGES += \
     Contacts \
     Dialer \
     DeskClock \
-    Etar \
     ExactCalculator \
     Canvas \
     LatinIME \
@@ -161,7 +160,7 @@ PRODUCT_PACKAGES += \
     Dialer \
     DeskClock \
     DocumentsUI \
-    Etar \
+    CalendarGoogle \
     ExactCalculator \
     LatinIME \
     messaging
