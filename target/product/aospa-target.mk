@@ -87,10 +87,6 @@ endif
 # Boot Animation
 $(call inherit-product, vendor/aospa/bootanimation/bootanimation.mk)
 
-# Camera
-PRODUCT_PACKAGES += \
-    Aperture
-
 # Launcher app icon pack
 PRODUCT_PACKAGES += \
     IconPackPUIAppIcons
@@ -163,7 +159,9 @@ PRODUCT_PACKAGES += \
     CalendarGoogle \
     ExactCalculator \
     LatinIME \
-    messaging
+    messaging \
+    TrichromeLibrary64 \
+    WebViewGoogle64
 
 $(call inherit-product, vendor/google/gms/config.mk)
 $(call inherit-product, vendor/google/pixel/config.mk)
