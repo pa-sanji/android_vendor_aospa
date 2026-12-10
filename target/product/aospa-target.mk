@@ -176,6 +176,10 @@ $(warning Building Without GMS)
 # Pixel Clocks
 $(call inherit-product, vendor/pixel/clocks/products/clocks.mk)
 
+# Camera / QR code scanner for vanilla builds
+PRODUCT_PACKAGES += \
+    Aperture
+
 # Google Sans: fonts_customization.xml and FontController default to these
 # families, which otherwise only ship with vendor/google/pixel on GMS builds.
 ifneq ($(wildcard vendor/google/pixel/proprietary/product/fonts),)
