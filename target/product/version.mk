@@ -75,20 +75,20 @@ ifdef AOSPA_BUILDTYPE
     ifeq ($(AOSPA_SIGNED_KEYS), true)
         AOSPA_BUILD_VARIANT := stable
     else
-        AOSPA_BUILD_VARIANT := Xtended-v7
+        AOSPA_BUILD_VARIANT := Xtended-v8
     endif
   else ifeq ($(AOSPA_BUILDTYPE), OFFICIAL)
     ifeq ($(AOSPA_SIGNED_KEYS), true)
         AOSPA_BUILD_VARIANT := official
     else
-        AOSPA_BUILD_VARIANT := Xtended-v7
+        AOSPA_BUILD_VARIANT := Xtended-v8
     endif
   endif
 else
   ifeq ($(AOSPA_SIGNED_KEYS), true)
       AOSPA_BUILD_VARIANT := official
   else
-      AOSPA_BUILD_VARIANT := Xtended-v7
+      AOSPA_BUILD_VARIANT := Xtended-v8
   endif
 endif
 
